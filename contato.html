@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contato - Vereador Reinaldo do Zé Lima</title>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@600;800&family=Roboto:wght@500&display=swap" rel="stylesheet">
+    <style>
+        body{
+            font-family:'Roboto',sans-serif;
+            background-image: url('https://i.imgur.com/BLc0wGa.png');
+            background-size: cover;
+            background-position: center;
+            background-repeat: no-repeat;
+            background-attachment: fixed;
+            margin:0;
+            padding:20px 0;
+        }
+        .container{max-width:1100px;margin:0 auto;padding:20px;}
+        h1{text-align:center;color:#ffffff;font-size:2.8rem;margin:40px 0 60px;font-family:'Montserrat',sans-serif;text-shadow:2px 2px 8px rgba(0,0,0,0.7);}
+        .grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:30px;}
+        .card{background:white;border-radius:20px;overflow:hidden;box-shadow:0 12px 35px rgba(0,0,0,0.18);transition:0.3s;text-decoration:none;color:inherit;}
+        .card:hover{transform:translateY(-12px);box-shadow:0 20px 50px rgba(0,0,0,0.25);}
+        .card img{width:100%;height:280px;object-fit:cover;}
+        .card-body{padding:30px;text-align:center;background:linear-gradient(135deg,#001f4d,#003366);color:white;}
+        .card-body h3{font-size:2rem;margin:0 0 15px;font-weight:800;}
+        .btn{display:block;margin:20px auto 0;padding:14px 30px;background:#ffcc00;color:#001f4d;font-weight:bold;border-radius:50px;text-decoration:none;font-size:1.2rem;width:220px;}
+        .btn:hover{background:white;color:#001f4d;}
+        .voltar{display:block;width:180px;margin:80px auto;padding:15px;background:#001f4d;color:white;text-align:center;border-radius:30px;text-decoration:none;font-weight:bold;}
+        .voltar:hover{background:#ffcc00;color:#001f4d;}
+        @media(max-width:480px){h1{font-size:2.2rem;}.card img{height:220px;}}
+    </style>
+</head>
+<body>
+    <div class="container">
+        <h1>Fale Comigo</h1>
+        <div class="grid">
+
+            <!-- WHATSAPP -->
+            <a href="https://w.app/cb3svg" target="_blank" class="card">
+                <img src="https://i.imgur.com/kgCaelJ.jpg" alt="WhatsApp">
+                <div class="card-body">
+                    <h3>WhatsApp</h3>
+                    <div class="btn">Conversar no WhatsApp</div>
+                </div>
+            </a>
+
+            <!-- INSTAGRAM -->
+            <a href="https://www.instagram.com/reinaldozelima/" target="_blank" class="card">
+                <img src="https://i.imgur.com/IAnn8bt.jpg" alt="Instagram">
+                <div class="card-body">
+                    <h3>Instagram</h3>
+                    <div class="btn">Acessar Instagram</div>
+                </div>
+            </a>
+
+            <!-- FACEBOOK -->
+            <a href="https://www.facebook.com/share/1JEsmLuxBa/?mibextid=LQQJ4d" target="_blank" class="card">
+                <img src="https://i.imgur.com/X7EM37q.jpg" alt="Facebook">
+                <div class="card-body">
+                    <h3>Facebook</h3>
+                    <div class="btn">Acessar Facebook</div>
+                </div>
+            </a>
+
+        </div>
+
+        <a href="index.html" class="voltar">Voltar ao Início</a>
+    </div>
+</body>
+</html>

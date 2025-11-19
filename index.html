@@ -1,0 +1,174 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Vereador Reinaldo do Zé Lima</title>
+    <meta name="description" content="Acervo oficial das ações do Vereador Reinaldo do Zé Lima - Madeiro/PI">
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@600;800&family=Roboto:wght@400;500&display=swap" rel="stylesheet">
+    <style>
+        *{margin:0;padding:0;box-sizing:border-box;}
+        body{
+            font-family:'Roboto',sans-serif;
+            background-image: url('https://i.imgur.com/iYILFJA.png');
+            background-size: cover;
+            background-position: center;
+            background-repeat: no-repeat;
+            background-attachment: fixed;
+            color:#333;
+            line-height:1.6;
+        }
+        header{background:url('https://i.imgur.com/sPVmZED.jpg') center/cover no-repeat;height:100vh;min-height:500px;position:relative;display:flex;align-items:center;justify-content:center;text-align:center;color:white;}
+        header::before{content:'';position:absolute;inset:0;background:rgba(0,30,90,0.62);}
+        .titulo{position:relative;z-index:2;padding:20px;}
+        .titulo h1{font-family:'Montserrat',sans-serif;font-size:clamp(2.5rem,10vw,5.5rem);font-weight:800;text-shadow:4px 4px 15px #000;}
+        .titulo p{font-size:clamp(1.3rem,5vw,2.2rem);margin-top:10px;text-shadow:2px 2px 10px #000;}
+        nav{background:#001f4d;padding:15px 0;position:sticky;top:0;z-index:100;}
+        .menu{display:flex;flex-wrap:wrap;justify-content:center;gap:12px;}
+        .menu a{color:white;text-decoration:none;font-weight:600;padding:10px 18px;border-radius:30px;transition:0.3s;}
+        .menu a:hover{background:#ffcc00;color:#001f4d;}
+        .container{max-width:1200px;margin:0 auto;padding:0 15px;}
+        h2{text-align:center;color:#001f4d;margin:70px 0 40px;font-size:clamp(2rem,6vw,2.8rem);}
+        h2::after{content:'';display:block;width:100px;height:6px;background:#ffcc00;margin:20px auto;border-radius:3px;}
+        .grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:25px;padding:15px;}
+        .card{background:white;border-radius:15px;overflow:hidden;box-shadow:0 8px 25px rgba(0,0,0,0.15);transition:0.3s;}
+        .card:hover{transform:translateY(-10px);}
+        .card-header{background:#001f4d;color:white;padding:16px;display:flex;align-items:center;font-size:1.15rem;font-weight:600;}
+        .num{background:#ffcc00;color:#001f4d;width:50px;height:50px;border-radius:50%;display:flex;align-items:center;justify-content:center;font-size:1.6rem;font-weight:bold;margin-right:12px;}
+        .card img{width:100%;height:420px;object-fit:cover;border-bottom:6px solid #ffcc00;}
+        .card-body{padding:20px;text-align:justify;}
+        .card-body h3{font-size:1.35rem;margin-bottom:12px;color:#001f4d;}
+        .noticia-card{cursor:pointer;text-decoration:none;}
+        .noticia-card img{height:auto;max-height:600px;object-fit:contain;background:white;}
+        footer{background:#001f4d;color:white;text-align:center;padding:50px 20px;margin-top:100px;}
+        @media(max-width:480px){.card img{height:350px;}}
+    </style>
+</head>
+<body>
+
+    <header>
+        <div class="titulo">
+            <h1>Vereador Reinaldo do Zé Lima</h1>
+            <p>Madeiro - Piauí | PSD</p>
+        </div>
+    </header>
+
+    <nav>
+        <div class="container menu">
+            <a href="#inicio">Início</a>
+            <a href="#requerimentos">Requerimentos</a>
+            <a href="#noticias">Notícias</a>
+            <a href="contato.html">Contato</a>
+        </div>
+    </nav>
+
+    <!-- TODOS OS 5 REQUERIMENTOS (agora completos) -->
+    <div class="container" id="requerimentos">
+        <h2>Requerimentos e Conquistas</h2>
+        <div class="grid">
+
+            <div class="card">
+                <div class="card-header"><div class="num">1</div> Requerimento nº 5/2025</div>
+                <img src="https://i.imgur.com/0NDZZUx.jpg" alt="Colégio Agrícola">
+                <div class="card-body">
+                    <h3>Reparos e substituição da fiação elétrica e telhado do Colégio Agrícola Municipal</h3>
+                    <p><strong>Objetivo:</strong> Reparos na rede elétrica e telhado.</p>
+                    <p><strong>Justificativa:</strong> Segurança e funcionamento da escola.</p>
+                    <p><strong>Data:</strong> 24 de setembro de 2025</p>
+                </div>
+            </div>
+
+            <div class="card">
+                <div class="card-header"><div class="num">2</div> Requerimento nº 3/2025</div>
+                <img src="https://i.imgur.com/5uhknCi.jpg" alt="Câmeras">
+                <div class="card-body">
+                    <h3>Instalação de Câmeras de Segurança nas Escolas Municipais</h3>
+                    <p><strong>Objetivo:</strong> Câmeras em todas as escolas.</p>
+                    <p><strong>Justificativa:</strong> Mais segurança para alunos e patrimônio.</p>
+                    <p><strong>Data:</strong> 24 de setembro de 2025</p>
+                </div>
+            </div>
+
+            <div class="card">
+                <div class="card-header"><div class="num">3</div> Requerimento nº 4/2025</div>
+                <img src="https://i.imgur.com/qtlr39d.jpg" alt="Laboratório">
+                <div class="card-body">
+                    <h3>Implantação de Laboratório de Informática no Colégio Agrícola</h3>
+                    <p><strong>Objetivo:</strong> Laboratório completo de informática.</p>
+                    <p><strong>Justificativa:</strong> Inclusão digital dos jovens.</p>
+                    <p><strong>Data:</strong> 24 de setembro de 2025</p>
+                </div>
+            </div>
+
+            <div class="card">
+                <div class="card-header"><div class="num">4</div> Requerimento nº __/2025</div>
+                <img src="https://i.imgur.com/N1dUESW.jpg" alt="Correios">
+                <div class="card-body">
+                    <h3>Unidade dos Correios Essencial em Madeiro</h3>
+                    <p><strong>Objetivo:</strong> Agência dos Correios no município.</p>
+                    <p><strong>Justificativa:</strong> Inclusão digital e financeira.</p>
+                    <p><strong>Data:</strong> 2025</p>
+                </div>
+            </div>
+
+            <div class="card">
+                <div class="card-header"><div class="num">5</div> Requerimento nº __/2025</div>
+                <img src="https://i.imgur.com/YoBpFAN.jpg" alt="Infraestrutura">
+                <div class="card-body">
+                    <h3>Infraestrutura urbana: sinalização, iluminação, ponte e matadouro</h3>
+                    <p><strong>Objetivos:</strong><br>• Sinalização e placas<br>• Iluminação pública<br>• Ponte na Seringa<br>• Matadouro público</p>
+                    <p><strong>Data:</strong> 2025</p>
+                </div>
+            </div>
+
+        </div>
+    </div>
+
+    <!-- SEÇÃO NOTÍCIAS -->
+<div class="container" id="noticias">
+    <h2>Notícias</h2>
+    <div class="grid">
+        
+        <!-- CARD CLICÁVEL QUE ABRE A PÁGINA DA NOTÍCIA -->
+        <a href="noticia-bandeira.html" class="noticia-card" style="text-decoration:none;color:inherit;">
+            <div class="card" style="text-align:center;padding:60px 20px;background:linear-gradient(135deg,#001f4d,#003366);color:white;height:100%;display:flex;flex-direction:column;justify-content:center;border-radius:15px;box-shadow:0 10px 30px rgba(0,0,0,0.3);">
+                <h3 style="font-size:3.2rem;margin:0;line-height:1.2;font-weight:800;">
+                    19 de Novembro
+                </h3>
+                <p style="font-size:2.2rem;margin:18px 0 0;font-weight:300;opacity:0.95;">
+                    Dia da Bandeira
+                </p>
+                <video controls style="width:100%;max-width:500px;border-radius:12px;margin:25px auto 0;box-shadow:0 4px 18px rgba(0,0,0,0.18);">
+                    <source src="https://i.imgur.com/Sga6TIm.mp4" type="video/mp4">
+                    Seu navegador não suporta vídeo HTML5.
+                </video>
+                <p style="margin-top:25px;font-size:1.2rem;opacity:0.85;">
+                    Clique para ler a mensagem completa →
+                </p>
+            </div>
+        </a>
+        <!-- NOTÍCIA 2: ABASTECIMENTO DE ÁGUA -->
+        <a href="noticia-agua.html" class="noticia-card" style="text-decoration:none;color:inherit;">
+            <div class="card" style="text-align:center;padding:50px 20px;background:linear-gradient(135deg,#0066cc,#0088cc);color:white;height:100%;display:flex;flex-direction:column;justify-content:center;border-radius:15px;box-shadow:0 10px 30px rgba(0,0,0,0.3);">
+                <h3 style="font-size:2.6rem;margin:0;line-height:1.2;font-weight:800;">
+                    Abastecimento de Água
+                </h3>
+                <p style="font-size:1.8rem;margin:15px 0 0;font-weight:300;">
+                    Queiroz e Pote Seco
+                </p>
+                <p style="margin-top:20px;font-size:1.1rem;opacity:0.9;">
+                    Melhorias realizadas com sucesso →
+                </p>
+            </div>
+        </a>
+
+    </div>
+</div>
+
+    <footer>
+        <p>© 2025 Vereador Reinaldo do Zé Lima - Madeiro/PI</p>
+        <p>Rua Elias Freitas, S/N, Centro - Madeiro-PI | camaramadeiro@gmail.com</p>
+    </footer>
+
+</body>
+</html>
